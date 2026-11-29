@@ -1,38 +1,38 @@
 {
   "telemetry": {
-    "timestamp": "2026-11-28T23:15:22Z",
+    "timestamp": "2026-11-29T05:12:50Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 475134882,
-      "epoch": 1099,
-      "slot_index": 366882,
+      "current_slot": 475235573,
+      "epoch": 1100,
+      "slot_index": 35573,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 84.93,
-      "current_tps": 1803.6,
-      "average_tps": 1626.6,
+      "epoch_progress_pct": 8.23,
+      "current_tps": 997.4,
+      "average_tps": 1000.2,
       "tps_history": [
-        1803.6,
-        1644.4,
-        1802.4,
-        1332.1,
-        1550.4
+        997.4,
+        1157.7,
+        1171.2,
+        827.8,
+        847.1
       ],
-      "total_transactions": 568810658708,
+      "total_transactions": 568840420562,
       "estimated_slot_time_ms": 408
     },
     "validators": {
-      "active_validators": 655,
-      "delinquent_validators": 10,
-      "total_validators": 665,
-      "delinquency_rate_pct": 1.5,
-      "total_stake_sol": 423553544.37,
-      "active_stake_sol": 423439966.82,
+      "active_validators": 651,
+      "delinquent_validators": 19,
+      "total_validators": 670,
+      "delinquency_rate_pct": 2.84,
+      "total_stake_sol": 424119683.5,
+      "active_stake_sol": 423974723.61,
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 70.6,
-      "sol_price_24h_change_pct": -1.05,
-      "defi_tvl_usd": 4572857661.9,
+      "sol_price_usd": 70.5,
+      "sol_price_24h_change_pct": -1.07,
+      "defi_tvl_usd": 4571635559.38,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -40,11 +40,11 @@
   },
   "anomalies": [
     {
-      "metric": "Network Status",
-      "severity": "NORMAL",
-      "value": "OPTIMAL",
-      "threshold": "All green",
-      "message": "All network health, throughput, and consensus metrics operating within nominal boundaries."
+      "metric": "TPS Degradation",
+      "severity": "WARNING",
+      "value": "997.4 TPS",
+      "threshold": "< 1800.0 TPS",
+      "message": "Throughput below standard baseline. Possible block producer congestion or network slowdown."
     }
   ]
 }
