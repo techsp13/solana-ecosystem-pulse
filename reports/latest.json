@@ -1,38 +1,38 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-05T00:32:02Z",
+    "timestamp": "2026-12-05T15:05:11Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 477576110,
-      "epoch": 1105,
-      "slot_index": 216110,
+      "current_slot": 477821045,
+      "epoch": 1106,
+      "slot_index": 29046,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 50.03,
-      "current_tps": 2707.7,
-      "average_tps": 2420.1,
+      "epoch_progress_pct": 6.72,
+      "current_tps": 2916.9,
+      "average_tps": 2716.9,
       "tps_history": [
-        2707.7,
-        2430.4,
-        2103.7,
-        2367.9,
-        2490.6
+        2916.9,
+        2492.3,
+        2880.6,
+        2360.8,
+        2934.0
       ],
-      "total_transactions": 569758401687,
+      "total_transactions": 569864264522,
       "estimated_slot_time_ms": 408
     },
     "validators": {
-      "active_validators": 639,
-      "delinquent_validators": 34,
-      "total_validators": 673,
-      "delinquency_rate_pct": 5.05,
-      "total_stake_sol": 420381217.02,
-      "active_stake_sol": 420103658.44,
+      "active_validators": 638,
+      "delinquent_validators": 36,
+      "total_validators": 674,
+      "delinquency_rate_pct": 5.34,
+      "total_stake_sol": 416118878.33,
+      "active_stake_sol": 415871088.31,
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 57.01,
-      "sol_price_24h_change_pct": -17.66,
-      "defi_tvl_usd": 3968795931.37,
+      "sol_price_usd": 54.88,
+      "sol_price_24h_change_pct": -15.16,
+      "defi_tvl_usd": 3918797016.47,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -42,14 +42,14 @@
     {
       "metric": "Validator Delinquency Spike",
       "severity": "WARNING",
-      "value": "5.05%",
+      "value": "5.34%",
       "threshold": "> 3.0%",
-      "message": "Elevated delinquent validator count (34 offline nodes)."
+      "message": "Elevated delinquent validator count (36 offline nodes)."
     },
     {
       "metric": "High SOL Volatility",
       "severity": "INFO",
-      "value": "17.66%",
+      "value": "15.16%",
       "threshold": "> 10.0%",
       "message": "Significant price movement in the past 24 hours."
     }
