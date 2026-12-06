@@ -1,23 +1,23 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-06T15:05:12Z",
+    "timestamp": "2026-12-06T23:51:02Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 478225662,
+      "current_slot": 478373522,
       "epoch": 1107,
-      "slot_index": 1662,
+      "slot_index": 149522,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 0.38,
-      "current_tps": 2461.2,
-      "average_tps": 2368.1,
+      "epoch_progress_pct": 34.61,
+      "current_tps": 1755.6,
+      "average_tps": 2121.8,
       "tps_history": [
-        2461.2,
-        2522.1,
-        2187.7,
-        2240.9,
-        2428.4
+        1755.6,
+        1706.8,
+        2182.2,
+        2541.5,
+        2423.0
       ],
-      "total_transactions": 570013095226,
+      "total_transactions": 570075983112,
       "estimated_slot_time_ms": 408
     },
     "validators": {
@@ -30,9 +30,9 @@
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 61.02,
-      "sol_price_24h_change_pct": 11.08,
-      "defi_tvl_usd": 4127028590.81,
+      "sol_price_usd": 61.13,
+      "sol_price_24h_change_pct": 8.5,
+      "defi_tvl_usd": 4180533577.89,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -40,18 +40,18 @@
   },
   "anomalies": [
     {
+      "metric": "TPS Degradation",
+      "severity": "WARNING",
+      "value": "1755.6 TPS",
+      "threshold": "< 1800.0 TPS",
+      "message": "Throughput below standard baseline. Possible block producer congestion or network slowdown."
+    },
+    {
       "metric": "Validator Delinquency Spike",
       "severity": "WARNING",
       "value": "5.04%",
       "threshold": "> 3.0%",
       "message": "Elevated delinquent validator count (34 offline nodes)."
-    },
-    {
-      "metric": "High SOL Volatility",
-      "severity": "INFO",
-      "value": "11.08%",
-      "threshold": "> 10.0%",
-      "message": "Significant price movement in the past 24 hours."
     }
   ]
 }
