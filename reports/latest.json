@@ -1,38 +1,38 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-10T21:52:13Z",
+    "timestamp": "2026-12-11T13:20:02Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 479957289,
+      "current_slot": 480216801,
       "epoch": 1111,
-      "slot_index": 5289,
+      "slot_index": 264802,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 1.22,
-      "current_tps": 3044.4,
-      "average_tps": 3163.9,
+      "epoch_progress_pct": 61.3,
+      "current_tps": 1418.1,
+      "average_tps": 1337.5,
       "tps_history": [
-        3044.4,
-        3260.2,
-        2907.8,
-        3603.3,
-        3003.8
+        1418.1,
+        1263.2,
+        1225.0,
+        1391.7,
+        1389.6
       ],
-      "total_transactions": 570641931308,
+      "total_transactions": 570729775413,
       "estimated_slot_time_ms": 408
     },
     "validators": {
-      "active_validators": 637,
-      "delinquent_validators": 41,
+      "active_validators": 636,
+      "delinquent_validators": 42,
       "total_validators": 678,
-      "delinquency_rate_pct": 6.05,
+      "delinquency_rate_pct": 6.19,
       "total_stake_sol": 412165876.75,
-      "active_stake_sol": 412083653.3,
+      "active_stake_sol": 412083507.58,
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 58.74,
-      "sol_price_24h_change_pct": -5.37,
-      "defi_tvl_usd": 4098284909.99,
+      "sol_price_usd": 57.35,
+      "sol_price_24h_change_pct": -4.82,
+      "defi_tvl_usd": 4031263232.29,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -40,11 +40,18 @@
   },
   "anomalies": [
     {
+      "metric": "TPS Degradation",
+      "severity": "WARNING",
+      "value": "1418.1 TPS",
+      "threshold": "< 1800.0 TPS",
+      "message": "Throughput below standard baseline. Possible block producer congestion or network slowdown."
+    },
+    {
       "metric": "Validator Delinquency Spike",
       "severity": "CRITICAL",
-      "value": "6.05%",
+      "value": "6.19%",
       "threshold": "> 3.0%",
-      "message": "Elevated delinquent validator count (41 offline nodes)."
+      "message": "Elevated delinquent validator count (42 offline nodes)."
     }
   ]
 }
