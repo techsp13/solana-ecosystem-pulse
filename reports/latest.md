@@ -1,5 +1,5 @@
 # ⚡ Solana Ecosystem Intelligence & Health Report
-> **Generated at:** `2026-12-17T21:43:54Z` | **Network:** `Solana Mainnet-Beta`  
+> **Generated at:** `2026-12-18T03:42:16Z` | **Network:** `Solana Mainnet-Beta`  
 > **Automated Telemetry Engine:** [Solana Ecosystem Pulse](https://github.com/techsp13/solana-ecosystem-pulse)
 
 ---
@@ -8,12 +8,12 @@
 
 | Metric | Value | Baseline / Target | Status |
 |---|---|---|---|
-| **Current Throughput** | **2,055.2 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
-| **Average TPS (Recent)** | **2,518.2 TPS** | > 2,000 TPS | 🟢 Nominal |
-| **Current Slot Height** | `#482,760,241` | — | 🟢 Synchronized |
-| **Epoch Progress** | **Epoch 1117 (50.06%)** | 432,000 slots | 🟢 On Schedule |
+| **Current Throughput** | **1,472.0 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
+| **Average TPS (Recent)** | **1,434.1 TPS** | > 2,000 TPS | 🟢 Nominal |
+| **Current Slot Height** | `#482,859,004` | — | 🟢 Synchronized |
+| **Epoch Progress** | **Epoch 1117 (72.92%)** | 432,000 slots | 🟢 On Schedule |
 | **Slot Execution Time** | **408 ms** | 400 ms target | 🟢 Healthy |
-| **Total Processed Txs** | `571,678,168,207` | Cumulative | 🟢 Continuous |
+| **Total Processed Txs** | `571,719,788,938` | Cumulative | 🟢 Continuous |
 
 ---
 
@@ -32,8 +32,8 @@
 
 | Metric | Value | 24h Trend |
 |---|---|---|
-| **SOL Price (USD)** | **$57.80** | `+6.98%` |
-| **Solana DeFi TVL** | **$4,027,265,593.26** | Robust liquidity |
+| **SOL Price (USD)** | **$55.39** | `-0.14%` |
+| **Solana DeFi TVL** | **$3,959,880,136.27** | Robust liquidity |
 | **24h DEX Volume** | **$2,850,000,000.00** | High on-chain velocity |
 | **Median Tx Fee** | **$0.00064** | Sub-cent execution |
 
@@ -43,6 +43,7 @@
 
 | Metric | Severity | Current Value | Assessment & Note |
 |---|---|---|---|
+| **TPS Degradation** | `🟡 WARNING` | `1472.0 TPS` | Throughput below standard baseline. Possible block producer congestion or network slowdown. |
 | **Validator Delinquency Spike** | `🔴 CRITICAL` | `6.44%` | Elevated delinquent validator count (44 offline nodes). |
 
 ---
