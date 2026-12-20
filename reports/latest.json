@@ -1,23 +1,23 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-19T20:48:55Z",
+    "timestamp": "2026-12-20T03:21:39Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 483540776,
+      "current_slot": 483649767,
       "epoch": 1119,
-      "slot_index": 132777,
+      "slot_index": 241767,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 30.74,
-      "current_tps": 1939.7,
-      "average_tps": 1861.4,
+      "epoch_progress_pct": 55.96,
+      "current_tps": 1620.1,
+      "average_tps": 1320.7,
       "tps_history": [
-        1939.7,
-        2030.6,
-        1943.1,
-        1693.2,
-        1700.3
+        1620.1,
+        1465.0,
+        1108.2,
+        1257.8,
+        1152.6
       ],
-      "total_transactions": 571953731003,
+      "total_transactions": 571990945573,
       "estimated_slot_time_ms": 408
     },
     "validators": {
@@ -30,15 +30,22 @@
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 59.89,
-      "sol_price_24h_change_pct": 4.78,
-      "defi_tvl_usd": 4090368563.86,
+      "sol_price_usd": 59.06,
+      "sol_price_24h_change_pct": -0.58,
+      "defi_tvl_usd": 4094866479.93,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
     }
   },
   "anomalies": [
+    {
+      "metric": "TPS Degradation",
+      "severity": "WARNING",
+      "value": "1620.1 TPS",
+      "threshold": "< 1800.0 TPS",
+      "message": "Throughput below standard baseline. Possible block producer congestion or network slowdown."
+    },
     {
       "metric": "Validator Delinquency Spike",
       "severity": "CRITICAL",
