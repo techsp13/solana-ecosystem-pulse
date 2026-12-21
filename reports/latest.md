@@ -1,5 +1,5 @@
 # ⚡ Solana Ecosystem Intelligence & Health Report
-> **Generated at:** `2026-12-20T21:00:05Z` | **Network:** `Solana Mainnet-Beta`  
+> **Generated at:** `2026-12-21T03:42:19Z` | **Network:** `Solana Mainnet-Beta`  
 > **Automated Telemetry Engine:** [Solana Ecosystem Pulse](https://github.com/techsp13/solana-ecosystem-pulse)
 
 ---
@@ -8,12 +8,12 @@
 
 | Metric | Value | Baseline / Target | Status |
 |---|---|---|---|
-| **Current Throughput** | **1,786.3 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
-| **Average TPS (Recent)** | **1,823.2 TPS** | > 2,000 TPS | 🟢 Nominal |
-| **Current Slot Height** | `#483,943,339` | — | 🟢 Synchronized |
-| **Epoch Progress** | **Epoch 1120 (23.92%)** | 432,000 slots | 🟢 On Schedule |
+| **Current Throughput** | **1,578.9 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
+| **Average TPS (Recent)** | **1,262.0 TPS** | > 2,000 TPS | 🟢 Nominal |
+| **Current Slot Height** | `#484,054,994` | — | 🟢 Synchronized |
+| **Epoch Progress** | **Epoch 1120 (49.77%)** | 432,000 slots | 🟢 On Schedule |
 | **Slot Execution Time** | **408 ms** | 400 ms target | 🟢 Healthy |
-| **Total Processed Txs** | `572,075,268,006` | Cumulative | 🟢 Continuous |
+| **Total Processed Txs** | `572,113,598,114` | Cumulative | 🟢 Continuous |
 
 ---
 
@@ -32,8 +32,8 @@
 
 | Metric | Value | 24h Trend |
 |---|---|---|
-| **SOL Price (USD)** | **$60.10** | `+0.39%` |
-| **Solana DeFi TVL** | **$4,090,244,421.96** | Robust liquidity |
+| **SOL Price (USD)** | **$59.06** | `-0.39%` |
+| **Solana DeFi TVL** | **$4,045,097,460.27** | Robust liquidity |
 | **24h DEX Volume** | **$2,850,000,000.00** | High on-chain velocity |
 | **Median Tx Fee** | **$0.00064** | Sub-cent execution |
 
@@ -43,7 +43,7 @@
 
 | Metric | Severity | Current Value | Assessment & Note |
 |---|---|---|---|
-| **TPS Degradation** | `🟡 WARNING` | `1786.3 TPS` | Throughput below standard baseline. Possible block producer congestion or network slowdown. |
+| **TPS Degradation** | `🟡 WARNING` | `1578.9 TPS` | Throughput below standard baseline. Possible block producer congestion or network slowdown. |
 | **Validator Delinquency Spike** | `🔴 CRITICAL` | `6.7%` | Elevated delinquent validator count (46 offline nodes). |
 
 ---
