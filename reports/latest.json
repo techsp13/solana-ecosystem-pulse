@@ -1,23 +1,23 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-27T21:49:09Z",
+    "timestamp": "2026-12-28T04:25:30Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 486752437,
+      "current_slot": 486862343,
       "epoch": 1126,
-      "slot_index": 320437,
+      "slot_index": 430343,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 74.18,
-      "current_tps": 2397.1,
-      "average_tps": 2001.6,
+      "epoch_progress_pct": 99.62,
+      "current_tps": 2157.8,
+      "average_tps": 2006.7,
       "tps_history": [
-        2397.1,
-        1988.2,
-        2061.9,
-        1867.4,
-        1693.4
+        2157.8,
+        1828.8,
+        1760.9,
+        1998.9,
+        2287.2
       ],
-      "total_transactions": 573122382546,
+      "total_transactions": 573167922523,
       "estimated_slot_time_ms": 408
     },
     "validators": {
@@ -30,9 +30,9 @@
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 60.19,
-      "sol_price_24h_change_pct": 0.59,
-      "defi_tvl_usd": 4127773361.32,
+      "sol_price_usd": 58.93,
+      "sol_price_24h_change_pct": -1.62,
+      "defi_tvl_usd": 4061637589.14,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
