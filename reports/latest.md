@@ -1,5 +1,5 @@
 # ⚡ Solana Ecosystem Intelligence & Health Report
-> **Generated at:** `2026-12-30T23:12:26Z` | **Network:** `Solana Mainnet-Beta`  
+> **Generated at:** `2026-12-31T04:47:14Z` | **Network:** `Solana Mainnet-Beta`  
 > **Automated Telemetry Engine:** [Solana Ecosystem Pulse](https://github.com/techsp13/solana-ecosystem-pulse)
 
 ---
@@ -8,12 +8,12 @@
 
 | Metric | Value | Baseline / Target | Status |
 |---|---|---|---|
-| **Current Throughput** | **2,197.3 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
-| **Average TPS (Recent)** | **2,378.5 TPS** | > 2,000 TPS | 🟢 Nominal |
-| **Current Slot Height** | `#487,972,829` | — | 🟢 Synchronized |
-| **Epoch Progress** | **Epoch 1129 (56.67%)** | 432,000 slots | 🟢 On Schedule |
+| **Current Throughput** | **2,763.4 TPS** | ~2,500 - 3,500 TPS | 🟢 Nominal |
+| **Average TPS (Recent)** | **2,230.8 TPS** | > 2,000 TPS | 🟢 Nominal |
+| **Current Slot Height** | `#488,065,643` | — | 🟢 Synchronized |
+| **Epoch Progress** | **Epoch 1129 (78.16%)** | 432,000 slots | 🟢 On Schedule |
 | **Slot Execution Time** | **408 ms** | 400 ms target | 🟢 Healthy |
-| **Total Processed Txs** | `573,711,024,845` | Cumulative | 🟢 Continuous |
+| **Total Processed Txs** | `573,767,753,059` | Cumulative | 🟢 Continuous |
 
 ---
 
@@ -32,8 +32,8 @@
 
 | Metric | Value | 24h Trend |
 |---|---|---|
-| **SOL Price (USD)** | **$60.03** | `+1.00%` |
-| **Solana DeFi TVL** | **$4,060,375,203.04** | Robust liquidity |
+| **SOL Price (USD)** | **$61.13** | `+3.53%` |
+| **Solana DeFi TVL** | **$3,950,692,073.44** | Robust liquidity |
 | **24h DEX Volume** | **$2,850,000,000.00** | High on-chain velocity |
 | **Median Tx Fee** | **$0.00064** | Sub-cent execution |
 
