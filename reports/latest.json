@@ -1,38 +1,38 @@
 {
   "telemetry": {
-    "timestamp": "2026-12-31T23:04:08Z",
+    "timestamp": "2027-01-01T05:02:36Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 488369950,
+      "current_slot": 488469537,
       "epoch": 1130,
-      "slot_index": 209951,
+      "slot_index": 309537,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 48.6,
-      "current_tps": 2028.2,
-      "average_tps": 2227.9,
+      "epoch_progress_pct": 71.65,
+      "current_tps": 1960.6,
+      "average_tps": 1921.1,
       "tps_history": [
-        2028.2,
-        2287.8,
-        2106.7,
-        2521.7,
-        2195.3
+        1960.6,
+        1885.6,
+        2273.9,
+        1625.6,
+        1859.9
       ],
-      "total_transactions": 573933655305,
+      "total_transactions": 573979137284,
       "estimated_slot_time_ms": 408
     },
     "validators": {
-      "active_validators": 637,
-      "delinquent_validators": 56,
+      "active_validators": 636,
+      "delinquent_validators": 57,
       "total_validators": 693,
-      "delinquency_rate_pct": 8.08,
+      "delinquency_rate_pct": 8.23,
       "total_stake_sol": 416529036.36,
-      "active_stake_sol": 416386182.36,
+      "active_stake_sol": 416316091.49,
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 60.04,
-      "sol_price_24h_change_pct": 0.15,
-      "defi_tvl_usd": 4083838189.54,
+      "sol_price_usd": 59.86,
+      "sol_price_24h_change_pct": -2.28,
+      "defi_tvl_usd": 4100176615.22,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -42,9 +42,9 @@
     {
       "metric": "Validator Delinquency Spike",
       "severity": "CRITICAL",
-      "value": "8.08%",
+      "value": "8.23%",
       "threshold": "> 3.0%",
-      "message": "Elevated delinquent validator count (56 offline nodes)."
+      "message": "Elevated delinquent validator count (57 offline nodes)."
     }
   ]
 }
