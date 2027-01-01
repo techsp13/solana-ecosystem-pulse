@@ -1,38 +1,38 @@
 {
   "telemetry": {
-    "timestamp": "2027-01-01T05:02:36Z",
+    "timestamp": "2027-01-01T14:24:04Z",
     "network": "Solana Mainnet-Beta",
     "performance": {
-      "current_slot": 488469537,
-      "epoch": 1130,
-      "slot_index": 309537,
+      "current_slot": 488625404,
+      "epoch": 1131,
+      "slot_index": 33405,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 71.65,
-      "current_tps": 1960.6,
-      "average_tps": 1921.1,
+      "epoch_progress_pct": 7.73,
+      "current_tps": 2227.0,
+      "average_tps": 2104.6,
       "tps_history": [
-        1960.6,
-        1885.6,
-        2273.9,
-        1625.6,
-        1859.9
+        2227.0,
+        2259.3,
+        2207.7,
+        1710.3,
+        2118.6
       ],
-      "total_transactions": 573979137284,
+      "total_transactions": 574044287239,
       "estimated_slot_time_ms": 408
     },
     "validators": {
       "active_validators": 636,
-      "delinquent_validators": 57,
-      "total_validators": 693,
-      "delinquency_rate_pct": 8.23,
-      "total_stake_sol": 416529036.36,
-      "active_stake_sol": 416316091.49,
+      "delinquent_validators": 58,
+      "total_validators": 694,
+      "delinquency_rate_pct": 8.36,
+      "total_stake_sol": 416574743.73,
+      "active_stake_sol": 416474630.57,
       "nakamoto_coefficient": 19
     },
     "economics": {
-      "sol_price_usd": 59.86,
-      "sol_price_24h_change_pct": -2.28,
-      "defi_tvl_usd": 4100176615.22,
+      "sol_price_usd": 60.95,
+      "sol_price_24h_change_pct": -2.51,
+      "defi_tvl_usd": 4124924284.08,
       "dex_volume_24h_usd": 2850000000.0,
       "stablecoin_market_cap_usd": 4250000000.0,
       "median_transaction_fee_usd": 0.00064
@@ -42,9 +42,9 @@
     {
       "metric": "Validator Delinquency Spike",
       "severity": "CRITICAL",
-      "value": "8.23%",
+      "value": "8.36%",
       "threshold": "> 3.0%",
-      "message": "Elevated delinquent validator count (57 offline nodes)."
+      "message": "Elevated delinquent validator count (58 offline nodes)."
     }
   ]
 }
